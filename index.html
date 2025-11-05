@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sleeplearning Earpieces — Learn While You Sleep</title>
+  <meta name="description" content="Sleeplearning earpieces: learn music, language, and facts while you sleep using patented micro-sound technology." />
+  <style>
+    :root{--bg:#cfe8ff;--card:#ffffff;--accent:#1d4ed8;--muted:#1e293b;--glass:rgba(255,255,255,0.4)}
+    html,body{height:100%;margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial;color:#000000;background:linear-gradient(180deg,#071025 0%, #071428 60%)}
+    .container{max-width:1000px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#60a5fa);display:flex;align-items:center;justify-content:center;font-weight:700;color:#062;box-shadow:0 6px 18px rgba(0,0,0,0.6)}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{color:var(--muted);margin:6px 0 0}
+
+    .hero{display:grid;grid-template-columns:1fr 360px;gap:24px;margin-top:28px}
+    .card{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.02)}
+
+    .price-card{display:flex;flex-direction:column;gap:12px;align-items:center;justify-content:center;text-align:center}
+    .price{font-size:2.2rem;font-weight:800}
+    .buy{background:linear-gradient(90deg,var(--accent),#60a5fa);border:none;padding:12px 20px;border-radius:10px;font-weight:700;cursor:pointer}
+    .buy:active{transform:translateY(1px)}
+
+    section{margin-top:20px}
+    h2{margin:0 0 12px}
+    .muted{color:var(--muted)}
+
+    ul.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;list-style:none;padding:0;margin:0}
+    ul.features li{background:var(--glass);padding:12px;border-radius:10px}
+
+    footer{margin-top:28px;color:var(--muted);font-size:0.9rem;text-align:center}
+
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .logo{width:48px;height:48px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">SL</div>
+        <div>
+          <h1>Sleeplearning Earpieces</h1>
+          <p class="lead">Learn faster. While you sleep.</p>
+        </div>
+      </div>
+      <nav aria-label="Primary">
+        <a href="#how" class="muted">How it works</a> &nbsp;•&nbsp; <a href="#why" class="muted">Why buy</a> &nbsp;•&nbsp; <a href="#pricing" class="muted">Pricing</a>
+      </nav>
+    </header>
+
+    <main class="hero">
+      <div class="card">
+        <h2 id="how">How does it work</h2>
+        <p class="muted">We made the sleeplearning earpieces with special tiny speakers that send micro sound waves into your ear. Those waves are converted into signals your brain can process — so you can learn while sleeping. We designed this technology ourselves and the design is patented. Famous sports athletes have already used it and said it works great.</p>
+
+        <h3 style="margin-top:16px">Real use examples</h3>
+        <ul class="features" style="margin-top:8px">
+          <li><strong>Learn songs before a concert</strong><div class="muted">Download a playlist prompt, wear the earpieces while you sleep, and wake up knowing the songs.</div></li>
+          <li><strong>Study for a big test</strong><div class="muted">Load a study prompt and let the earpieces play targeted micro-sound cues while you sleep.</div></li>
+          <li><strong>Language practice</strong><div class="muted">Brush up on vocabulary and phrases without extra awake study time.</div></li>
+        </ul>
+
+        <h3 style="margin-top:16px">Safety & Quality</h3>
+        <p class="muted">Our earpieces are built with low-volume, focused micro-audio and tested for comfort. Always follow the included safety guidelines and consult a professional if you have concerns about sleep devices.</p>
+      </div>
+
+      <aside class="card price-card">
+        <div style="font-size:0.9rem;color:var(--muted)">Special launch price</div>
+        <div class="price">€149,99</div>
+        <div class="muted">One-time purchase — patented technology</div>
+        <button class="buy" onclick="buyNow()">Buy now</button>
+        <small class="muted">30-day money-back guarantee</small>
+      </aside>
+    </main>
+
+    <section id="why" class="card">
+      <h2>Why would you buy it?</h2>
+      <p class="muted">What do you do if a friend asks you to go to a concert and you don't know the songs? Buy our product, download a prompt with the songs, and put it in while sleeping — when you wake up you know the songs. Or if you have a big test tomorrow, download a prompt for it. Studying like before is a thing of the past — now you can top up your learning while you rest.</p>
+
+      <h3 style="margin-top:12px">Who it's for</h3>
+      <ul class="features" style="margin-top:8px">
+        <li><strong>Students</strong><div class="muted">Quick review before exams.</div></li>
+        <li><strong>Music fans</strong><div class="muted">Learn playlists before shows.</div></li>
+        <li><strong>Athletes & professionals</strong><div class="muted">Practice mental cues and playbooks.</div></li>
+      </ul>
+    </section>
+
+    <section id="pricing" class="card">
+      <h2>Pricing</h2>
+      <p class="muted">We are selling our product for <strong>€149,99</strong>. You may think that's expensive, but in fact it isn't — we're the first and only in the world with this technology, and our design is patented so no one can steal our design soon.</p>
+
+      <h3 style="margin-top:12px">What's included</h3>
+      <ul class="features" style="margin-top:8px">
+        <li>Pair of Sleeplearning earpieces</li>
+        <li>Charging case and USB-C cable</li>
+        <li>Access to an online prompt library</li>
+        <li>Quick-start guide and safety instructions</li>
+      </ul>
+    </section>
+
+    
+
+    <footer>
+      <div class="muted">© Sleeplearning — patented micro-sound earpieces. Questions? Email <a href="mailto:hello@sleeplearning.example">hello@sleeplearning.example</a></div>
+    </footer>
+  </div>
+
+  <script>
+    function buyNow(){
+      alert('Thanks! This is a demo site. To add a real checkout, connect a payment provider (Stripe, PayPal, etc.).');
+    }
+  </script>
+</body>
+</html>
